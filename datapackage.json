@@ -59,8 +59,8 @@
       "name": "journal_scorecard.csv",
       "path": "journal_scorecard.csv",
       "mediatype": "text/csv",
-      "bytes": 56373,
-      "hash": "sha256:7c361fa10c8fbbe95eafb665c1cbbefcf40fdbce88398441c2710d24cf276757"
+      "bytes": 55552,
+      "hash": "sha256:0d9d9c7ca9e22710e17797b123286d459c54858b9e81d0bb40c72075e024d26c"
     },
     {
       "name": "retraction_watch_proof.json",
