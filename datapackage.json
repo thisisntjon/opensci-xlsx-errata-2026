@@ -1,0 +1,80 @@
+{
+  "profile": "https://datapackage.org/profiles/2.0/datapackage.json",
+  "name": "opensci-xlsx-errata-2026",
+  "title": "OpenSci-XLSX Errata Census (2026) v1.0.0",
+  "version": "1.0.0",
+  "created": "2026-12-10",
+  "description": "Deterministic 2024-2026 CC-BY/CC0 PMC supplementary spreadsheet census (273,303 valid workbooks, 5,341 Tier-1 workbooks across 4,488 active unretracted articles).",
+  "homepage": "https://simoneresearch.com/errata/opensci-xlsx/",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "Jonathan Simone",
+      "organization": "Simone Systems Research",
+      "role": "author"
+    }
+  ],
+  "resources": [
+    {
+      "name": "ai_colophon.md",
+      "path": "AI_COLOPHON.md",
+      "mediatype": "text/markdown",
+      "bytes": 1048,
+      "hash": "sha256:851bf8e8f473299a015766d0b0dac0e84eccaabeb30e7c7188232cc88db6df43"
+    },
+    {
+      "name": "benign_exclusions.md",
+      "path": "BENIGN_EXCLUSIONS.md",
+      "mediatype": "text/markdown",
+      "bytes": 578,
+      "hash": "sha256:1c223ec39b7197544b052b22e22d607f5a33158a2a5fe3ebd551317d5041e7e5"
+    },
+    {
+      "name": "citation.cff",
+      "path": "CITATION.cff",
+      "mediatype": "text/yaml",
+      "bytes": 310,
+      "hash": "sha256:58402da296cbe92611f1b5deef81ea009a243b09836952447924cf14acb1e368"
+    },
+    {
+      "name": "disputed.md",
+      "path": "DISPUTED.md",
+      "mediatype": "text/markdown",
+      "bytes": 455,
+      "hash": "sha256:f18e4a31695dbedbd7ae119310e4c35fc7c61299f36d5e62e49f46abcd88f678"
+    },
+    {
+      "name": "errata_rows.jsonl",
+      "path": "errata_rows.jsonl",
+      "mediatype": "application/x-ndjson",
+      "bytes": 6308024,
+      "hash": "sha256:d97d66a95eb24de34178d2109242f2f1cc7cc7e8a55c753139fa48087cd1102a"
+    },
+    {
+      "name": "journal_scorecard.csv",
+      "path": "journal_scorecard.csv",
+      "mediatype": "text/csv",
+      "bytes": 56373,
+      "hash": "sha256:7c361fa10c8fbbe95eafb665c1cbbefcf40fdbce88398441c2710d24cf276757"
+    },
+    {
+      "name": "retraction_watch_proof.json",
+      "path": "retraction_watch_proof.json",
+      "mediatype": "application/json",
+      "bytes": 459,
+      "hash": "sha256:13d9d4f2ec2ab0ef7540b09e8a86085ad0bf2f3dbc0d4bdeda0841135f2a7d55"
+    },
+    {
+      "name": "summary.json",
+      "path": "summary.json",
+      "mediatype": "application/json",
+      "bytes": 569,
+      "hash": "sha256:eb5f6c80ac0473ac916acf6e7fb6cebf238913f67b3be2aa6ef818498628c7b0"
+    }
+  ]
+}

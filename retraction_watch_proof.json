@@ -1,0 +1,13 @@
+{
+  "verified_date": "2026-12-10",
+  "source_url": "https://gitlab.com/crossref/retraction-watch-data",
+  "retraction_watch_rows": 74590,
+  "retraction_watch_unique_dois": 65542,
+  "audited_ccby_articles": 110112,
+  "matched_retracted_ccby_articles": 4,
+  "tier1_errata_among_retracted": 0,
+  "active_unretracted_tier1_articles": 4488,
+  "active_unretracted_tier1_pct": 100.0,
+  "raw_all_license_articles_checked": 178175,
+  "raw_all_license_rw_matches": 6
+}

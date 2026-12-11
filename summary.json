@@ -1,0 +1,19 @@
+{
+  "audit_id": "opensci-xlsx-errata-2026",
+  "release_version": "1.0.0",
+  "verified_date": "2026-12-10",
+  "workbooks_valid": 273303,
+  "articles_valid": 110112,
+  "journals_valid": 2875,
+  "total_cells_parsed": 16910446906,
+  "total_formula_cells": 140778087,
+  "tier1_workbooks": 5341,
+  "tier1_wb_rate_pct": 1.954,
+  "tier1_articles": 4488,
+  "tier1_article_rate_pct": 4.076,
+  "orthogonality_vs_gene_date_pct": 95.39,
+  "md5_verified_exact": 273480,
+  "active_unretracted_tier1_pct": 100.0,
+  "peer_reviewed_wb_rate_pct": 1.931,
+  "preprint_wb_rate_pct": 3.138
+}
